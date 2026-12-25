@@ -1,0 +1,5 @@
+# Copy to db.properties (git-ignored) and fill in your own values.
+# The DB_URL, DB_USER and DB_PASSWORD environment variables override these.
+db.url=jdbc:mysql://localhost:3306/property_management_system
+db.user=your_mysql_user
+db.password=your_mysql_password

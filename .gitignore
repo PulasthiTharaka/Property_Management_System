@@ -1,0 +1,30 @@
+# Local settings and secrets
+src/main/resources/db.properties
+.env
+
+# Build output
+target/
+build/
+bin/
+*.class
+*.war
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# NetBeans and VS Code
+nbproject/private/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db

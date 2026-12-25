@@ -1,0 +1,565 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: none;
+}
+
+.logo1 {
+    width: 65px;
+    height: 65px;
+    z-index: 12;
+    position: fixed;
+    right: 400px;
+    border-radius: 50%;
+}
+
+/*-------Header section--------*/
+
+header {
+    height: 60px;
+    background: rgba(0, 0, 0, 0.767);
+    width: 100%;
+    z-index: 12;
+    position: fixed;
+    top: 0px;
+}
+
+/*-------Header section- company name---------*/
+
+.logo {
+    float: right;
+    line-height: 60px;
+}
+
+.logo label {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Arial Rounded MT, Bold;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/*-------Header section-navigation bar---------*/
+
+nav {
+    width:700px;
+    float: left;
+    line-height:60px;
+    background-color: rgba(0, 0, 0, 0.747);
+    position: absolute;
+    left: 25%;
+    padding-left:160px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: Arial Rounded MT, Bold;
+    letter-spacing: 2px;
+    font-size: 15px;
+    padding: 17px;
+    color: #fff;
+
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.active {
+    background-color: rgb(255, 166, 0);
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.dropdown1 {
+
+  color: white;
+   padding:15px;
+   border-radius: 10px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.466);
+  height:120px;
+  width: 204px;
+  padding:10px;
+  border-radius: 20px;
+
+}
+
+.dropdownContent a {
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.dropdownContent a:hover {background-color: white}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+
+}
+
+.dropdown:hover .dropdown1 {
+  background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/*---------Banner section---------*/
+
+.banner-area {
+    width: 100%;
+    height: 420px;
+    position: sticky;
+    top: 6%;
+    background-image: url("../img/14.jpg");
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center center;
+}
+
+.banner-area h2 {
+    padding-top: 6%;
+    text-align: center;
+    font-size: 100px;
+    font-family: Arial Rounded MT, Bold;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow: 10px 10px black;
+}
+
+/*------Content-descriptions--------*/
+
+.content-area {
+    width: 100%;
+    position: relative;
+    top: 40%;
+    background: rgb(54, 52, 49);
+    color: white;
+    height: 1000px;
+
+}
+
+.div1{
+    position: absolute;
+    width: 100%;
+    height: 560px;
+    background: rgb(54, 52, 49);
+
+}
+
+.div2{
+
+    width: 31%;
+    height: 430px;
+    background-color: #000000cc;
+    position: absolute;
+    left: 1.5%;
+    top:60px;
+     border-radius: 25px;
+     border-bottom: 18px solid orangered ;
+     border-right:4px solid orangered;
+     border-left: 4px solid orangered;
+     border-top: 4px solid orangered;
+      box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+
+}
+.div3{
+    ;
+    width: 31%;
+    height: 430px;
+    background-color: #000000cc;
+    position: absolute;
+    right: 34.4%;
+    top:60px;
+     border-radius: 25px;
+      border-radius: 25px;
+         border-bottom: 18px solid orangered ;
+     border-right:4px solid orangered;
+     border-left: 4px solid orangered;
+     border-top: 4px solid orangered;
+      box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+
+}
+
+.div4{
+    ;
+    width: 31%;
+    height: 430px;
+    background-color: #000000cc;
+    position: absolute;
+    right: 1.5%;
+    top:60px;
+     border-radius: 25px;
+      border-radius: 25px;
+         border-bottom: 18px solid orangered ;
+     border-right:4px solid orangered;
+     border-left: 4px solid orangered;
+     border-top: 4px solid orangered;
+      box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+
+}
+
+.img1{
+    height: 200px;
+    width: 400px;
+    box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+    border-radius: 20px;
+    position: absolute;
+    left:17.8%;
+    top: -8%;
+
+}
+
+.img1:hover{
+    transform: scale(1.1);
+    transition: transform .5s;
+
+}
+
+.img2{
+     width: 100%;
+    height: 560px;
+}
+
+.text1{
+    position: absolute;
+    top:50%;
+    font-size: 22px;
+    left: 5%;
+    right: 5%;
+
+}
+
+.buttn1 {
+    cursor: pointer;
+    background-color: #ff7c10;
+    color: black;
+   padding:20px;
+   border-radius: 15px;
+  font-size: 17px;
+  border: none;
+
+}
+.buttn {
+    position: relative;
+    display: inline-block;
+    color: black;
+    background-color: #ff7c10;
+    text-align: center;
+    padding: 20px 100px;
+    box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-family: Arial Rounded MT, Bold;
+    position: absolute;
+    top: 50%;
+    left: 22%
+}
+
+.buttnContent {
+  display: none;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.466);
+  height:80px;
+  width: 300px;
+  padding:20px;
+  border-radius: 20px;
+  right: 0%;
+  top:100%;
+
+}
+
+.buttnContent a {
+  color: white;
+  padding: 10px 40px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.buttnContent a:hover {
+    background-color: white;
+    color: black;
+}
+
+.buttn:hover .buttnContent {
+  display: block;
+
+}
+
+.buttn:hover{
+    transform: scale(1.1);
+    transition: transform .5s;
+}
+
+.buttn:hover .buttn1 {
+  background-color: #ff7c10;
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+        transform: scale(1.1);
+    transition: transform .5s;
+}
+
+   .img{
+	height:125px;
+	width:125px;
+	border-radius: 50%;
+	position:absolute;
+	left:3%;
+	top:97%;
+	box-shadow: 0px 12px 0px 12px black, 0px 12px 0px 12px black;
+
+}
+
+.image{
+position:absolute;
+background-color:black;
+height:300px;
+
+}
+
+h3 {
+
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+    position:absolute;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 900;
+}
+
+.image1{
+  position:absolute;
+  left:14%;
+  top:65%;
+}
+
+.image2{
+  position:absolute;
+  left:30%;
+  top:65%;
+}
+
+.image3{
+  position:absolute;
+  left:46%;
+  top:65%;
+}
+
+.image4{
+  position:absolute;
+  left:62%;
+  top:65%;
+}
+
+.image5{
+  position:absolute;
+  left:78%;
+  top:65%;
+}
+
+.t1{
+
+width:175px;
+ position:absolute;
+ top:1180%;
+ text-align:center;
+}
+
+/*-------Footer-------*/
+
+footer {
+    position: relative;
+    bottom: 0;
+}
+
+.footer-distributed {
+    background-color: black;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    font: bold 16px sans-serif;
+    padding: 30px 0px 60px 30px;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+    width: 33%;
+}
+
+.footer-distributed h3 {
+    color: white;
+    font: normal 36px 'Cookie', cursive;
+    margin: 0;
+}
+
+/* The company logo */
+
+.footer-distributed .footer-left img {
+    width: 30%;
+}
+
+.footer-distributed h3 span {
+    color: #ff7c10;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+    color: #ffffff;
+    padding: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a:hover {
+    color: #ff7c10;
+}
+
+.footer-distributed .footer-links a {
+    display: inline-block;
+    line-height: 1.8;
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+    color: #8f9296;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+    width: 36.5%;
+}
+
+.footer-distributed .footer-center i {
+    background-color: #33383b;
+    color: #ffffff;
+    font-size: 25px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    padding: 5px;
+    vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+    font-size: 17px;
+    line-height: 30px;
+}
+
+.footer-distributed .footer-center p {
+    display: inline-block;
+    color: #ffffff;
+    vertical-align: middle;
+    margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.footer-distributed .footer-center p a {
+    color: #ff7c10;
+    text-decoration: none;
+    ;
+}
+
+/* Footer Right */
+
+.footer-distributed .footer-right {
+    width: 30%;
+}
+
+.footer-distributed .footer-company-about {
+    line-height: 20px;
+    color: #92999f;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+    display: block;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-distributed .footer-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    background-color: #33383b;
+    border-radius: 2px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 3px;
+    margin-bottom: 5px;
+}
+
+.footer-distributed .footer-icons a:hover {
+    background-color: orange;
+}
+
+.message {
+    padding: 16px;
+    text-align: center;
+    font: bold 18px Arial, sans-serif;
+    color: white;
+    background-color: rgb(170, 40, 20);
+}
+
+.link-button {
+    border: none;
+    background: none;
+    font: inherit;
+    color: white;
+    cursor: pointer;
+}
+
+/* Keep the company name above the navigation bar */
+.logo {
+    position: relative;
+    z-index: 13;
+}

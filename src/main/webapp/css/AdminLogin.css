@@ -1,0 +1,489 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: none;
+}
+
+.logo1 {
+    width: 65px;
+    height: 65px;
+    z-index: 12;
+    position: fixed;
+    right: 400px;
+    border-radius: 50%;
+}
+
+/*-------Header section--------*/
+
+header {
+    height: 60px;
+    background: rgba(0, 0, 0, 0.767);
+    width: 100%;
+    z-index: 12;
+    position: fixed;
+    top: 0px;
+}
+
+/*-------Header section- company name---------*/
+
+.logo {
+    float: right;
+    line-height: 60px;
+}
+
+.logo label {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: Arial Rounded MT, Bold;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+/*-------Header section-navigation bar---------*/
+
+nav {
+    width:700px;
+    float: left;
+    line-height:60px;
+    background-color: rgba(0, 0, 0, 0.747);
+    position: absolute;
+    left: 25%;
+    padding-left:160px;
+}
+
+nav a {
+    text-decoration: none;
+    font-family: Arial Rounded MT, Bold;
+    letter-spacing: 2px;
+    font-size: 15px;
+    padding: 17px;
+    color: #fff;
+
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.active {
+    background-color: rgb(255, 166, 0);
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.dropdown1 {
+
+  color: white;
+   padding:15px;
+   border-radius: 10px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdownContent {
+  display: none;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.466);
+  height:120px;
+  width: 205px;
+  padding:10px;
+  border-radius: 20px;
+
+}
+
+.dropdownContent a {
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.dropdownContent a:hover {background-color: white}
+
+.dropdown:hover .dropdownContent {
+  display: block;
+
+}
+
+.dropdown:hover .dropdown1 {
+  background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/*---------Banner section---------*/
+
+.banner-area {
+    width: 100%;
+    height: 350px;
+    position: sticky;
+    top: 6%;
+    background-image: url(../img/oop11.jpg);
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-position: center center;
+}
+
+.banner-area h2 {
+    padding-top: 12%;
+    text-align: center;
+    font-size:100px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow:15px 10px 4px black;
+
+}
+
+.content-area {
+    width: 100%;
+    position: relative;
+    top: 10%;
+    background: rgb(92, 79, 59);
+    color: white;
+    height: 1200px;
+
+}
+
+.content-area h2{
+    font-family: bignoodletitling;
+    letter-spacing: 4px;
+    padding-top: 30px;
+    font-size: 40px;
+    margin: 0;
+}
+
+.content-area p{
+    padding: 2% 0;
+    font-family: marienda;
+    line-height: 30px;
+}
+
+    .contain {
+        margin-top: 100px;
+        margin-bottom: 200px;
+        margin-left: auto;
+        margin-right: auto;
+
+        background-color: rgba(0, 0, 0, 0.699);
+       	border:5px solid orangered;
+        border-radius: 25px;
+        padding: 20px;
+        width: 82%;
+        position: relative;
+        box-shadow: 0 32px 64px 0 black, 0 6px 20px black;
+    	background-image: url(../img/oop12.jpg);
+    }
+    .regimg1{
+        height:70px;
+        width:70px;
+        border-radius: 50%;
+    }
+
+    .up{
+        margin-top: 50px;
+        margin-left: 0px;
+        font-size: 20px;
+        position: relative;
+    }
+
+    .down{
+        margin-top: 50px;
+        margin-bottom: 50px;
+        margin-left:0px;
+        font-size: 20px;
+        position: relative;
+    }
+
+    .heading h1{
+        font-family: Arial Rounded MT,Bold;
+        font-size: 40px;
+        margin-top: 20px;
+        text-align: center;
+        color: white;
+    }
+
+    .label{
+        font-family: Arial Rounded MT,Bold;
+        font-size: 25px;
+        font-weight: 900;
+        color: white;
+         padding: 10px 20px;
+        border-radius: 10px;
+        background-color:rgba(3, 3, 3, 0.699);
+    }
+
+    input:hover{
+        background-color:rgba(253,253,253,0.664);
+        color: black;
+        transform: scale(1.1);
+    transition: transform .8s;
+    }
+
+    .txtbox {
+        width: 60%;
+        padding: 20px 30px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        border: none;
+        border-radius: 10px;
+        background-color:rgba(3, 3, 3, 0.699);
+        box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+        color:white;
+        font-size: 20px;
+        border-bottom:5px solid orangered;
+        letter-spacing: 2px;
+      }
+
+      .submit {
+        font-family: Arial Rounded MT,Bold;
+        font-size: 20px;
+        font-weight: 900;
+        background-color: orangered;
+        border:2px solid black;
+        border-radius: 10px;
+        color:black;
+        box-shadow: 0 8px 16px 0 black, 0 6px 20px black;
+        padding: 20px 140px;
+        text-decoration: none;
+        margin: 4px 2px;
+        cursor: pointer;
+
+      }
+      .submit:hover{
+        		  background-color: white;
+       			   color: black;
+                transform: scale(1.1);
+   				transition: transform .8s;
+      }
+
+    .connect{
+        font-family: Arial Rounded MT,Bold;
+        color: white;
+        font-size: 15px;
+    }
+
+    .facebook{
+        background-color: rgb(67, 67, 255);
+        border: 2px solid white;
+        color: white;
+        border-radius: 10px;
+        padding-top: 25px;
+        padding-left: 18px;
+        padding-bottom: 10px;
+        padding-right: 18px;
+        margin: 0px;
+    }
+
+    .twitter{
+        background-color: rgb(57, 192, 255);
+        border: 2px solid white;
+        color: white;
+        border-radius: 10px;
+        padding-top: 25px;
+        padding-left: 10px;
+        padding-bottom: 10px;
+        padding-right: 10px;
+        margin: 50px;
+    }
+
+    .google-plus{
+        background-color: rgb(252, 34, 34);
+        border: 2px solid white;
+        color: white;
+        border-radius: 10px;
+        padding-top: 25px;
+        padding-left: 5px;
+        padding-bottom: 10px;
+        padding-right: 5px;
+        margin: 0px;
+    }
+/*-------Footer-------*/
+
+footer {
+    position: relative;
+    bottom: 0;
+}
+
+.footer-distributed {
+    background-color: black;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    font: bold 16px sans-serif;
+    padding: 30px 0px 60px 30px;
+}
+
+.footer-distributed .footer-left,
+.footer-distributed .footer-center,
+.footer-distributed .footer-right {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Footer left */
+
+.footer-distributed .footer-left {
+    width: 33%;
+}
+
+.footer-distributed h3 {
+    color: white;
+    font: normal 36px 'Cookie', cursive;
+    margin: 0;
+}
+
+/* The company logo */
+
+.footer-distributed .footer-left img {
+    width: 30%;
+}
+
+.footer-distributed h3 span {
+    color: #ff7c10;
+}
+
+/* Footer links */
+
+.footer-distributed .footer-links {
+    color: #ffffff;
+    padding: 20px 0 12px;
+}
+
+.footer-distributed .footer-links a:hover {
+    color: #ff7c10;
+}
+
+.footer-distributed .footer-links a {
+    display: inline-block;
+    line-height: 1.8;
+    text-decoration: none;
+    color: inherit;
+}
+
+.footer-distributed .footer-company-name {
+    color: #8f9296;
+    font-size: 14px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Footer Center */
+
+.footer-distributed .footer-center {
+    width: 36.5%;
+}
+
+.footer-distributed .footer-center i {
+    background-color: #33383b;
+    color: #ffffff;
+    font-size: 25px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    padding: 5px;
+    vertical-align: middle;
+}
+
+.footer-distributed .footer-center i.fa-envelope {
+    font-size: 17px;
+    line-height: 30px;
+}
+
+.footer-distributed .footer-center p {
+    display: inline-block;
+    color: #ffffff;
+    vertical-align: middle;
+    margin: 0;
+}
+
+.footer-distributed .footer-center p span {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+.footer-distributed .footer-center p a {
+    color: #ff7c10;
+    text-decoration: none;
+    ;
+}
+
+/* Footer Right */
+
+.footer-distributed .footer-right {
+    width: 30%;
+}
+
+.footer-distributed .footer-company-about {
+    line-height: 20px;
+    color: #92999f;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.footer-distributed .footer-company-about span {
+    display: block;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-distributed .footer-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    background-color: #33383b;
+    border-radius: 2px;
+    font-size: 20px;
+    color: #ffffff;
+    text-align: center;
+    line-height: 35px;
+    margin-right: 3px;
+    margin-bottom: 5px;
+}
+
+.footer-distributed .footer-icons a:hover {
+    background-color: orange;
+}
+
+.message {
+    padding: 16px;
+    text-align: center;
+    font: bold 18px Arial, sans-serif;
+    color: white;
+    background-color: rgb(170, 40, 20);
+}
+
+.link-button {
+    border: none;
+    background: none;
+    font: inherit;
+    color: white;
+    cursor: pointer;
+}
+
+/* Keep the company name above the navigation bar */
+.logo {
+    position: relative;
+    z-index: 13;
+}

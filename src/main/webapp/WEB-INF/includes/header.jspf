@@ -1,0 +1,23 @@
+<%@ page pageEncoding="UTF-8"%>
+<header>
+    <div class="logo">
+        <img class="logo1" src="img/nav1.jpg" alt="">
+        <label>DYIP Residencies PVC</label>
+    </div>
+    <nav>
+        <a href="Homepage.jsp">Home</a>
+        <a href="properties">Properties</a>
+        <c:choose>
+            <c:when test="${not empty sessionScope.adminId}">
+                <a href="profile">My Profile</a>
+                <form action="logout" method="post" style="display: inline;">
+                    <button type="submit" class="link-button">Logout</button>
+                </form>
+            </c:when>
+            <c:otherwise>
+                <a href="login">Admin Login</a>
+                <a href="register">Register</a>
+            </c:otherwise>
+        </c:choose>
+    </nav>
+</header>
