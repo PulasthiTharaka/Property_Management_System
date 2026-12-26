@@ -113,3 +113,7 @@ project's own code.
 - Rentals, client accounts, and the About and Contact pages are not included
 - The layout is designed for desktop screens
 - Icons and fonts load from public CDNs
+
+## Credits
+
+The original 2021 system was a SLIIT group project. This repository holds two of its modules, admin accounts and property search, cleaned up and maintained by [Pulasthi Tharaka](https://github.com/PulasthiTharaka).
